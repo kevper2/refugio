@@ -1,0 +1,6 @@
+{
+  "name": "El Refugio — Sandwich y Focaccias",
+  "description": "Sistema integral de pedidos online, tablet de barra, comandera automática térmica y CRM administrativo para El Refugio de sandwich y focaccias.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

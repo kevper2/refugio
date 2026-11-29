@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --refugio-cream: #f6f0df;
+    --refugio-cream-card: #fbf7ec;
+    --refugio-green: #0d4d2c;
+    --refugio-green-dark: #09371f;
+    --refugio-red: #ba1f16;
+    --refugio-red-dark: #93160f;
+    --refugio-ink: #1c1b18;
+    --refugio-muted: #575247;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--refugio-cream);
+    color: var(--refugio-ink);
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    background-color: var(--refugio-cream);
+    color: var(--refugio-ink);
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.font-display {
+  font-family: "Bricolage Grotesque", "Plus Jakarta Sans", sans-serif;
+}
+
+.font-mono-tabular {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Dotted menu leader lines matching the printed menu board */
+.menu-leader {
+  flex: 1 1 auto;
+  border-bottom: 2px dotted rgba(28, 27, 24, 0.35);
+  margin: 0 0.5rem 0.25rem;
+  min-width: 1rem;
+}
+
+/* Thermal 80mm receipt print stylesheet for Comandera */
+@media print {
+  @page {
+    size: 80mm auto;
+    margin: 2mm;
+  }
+
+  body * {
+    visibility: hidden !important;
+  }
+
+  #comandera-print-area,
+  #comandera-print-area * {
+    visibility: visible !important;
+  }
+
+  #comandera-print-area {
+    position: fixed !important;
+    left: 0 !important;
+    top: 0 !important;
+    width: 76mm !important;
+    margin: 0 !important;
+    padding: 4mm !important;
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-family: "JetBrains Mono", monospace !important;
+    font-size: 11px !important;
+    line-height: 1.35 !important;
+    box-shadow: none !important;
+    border: none !important;
+  }
+}
